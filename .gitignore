@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+dist/
+frontend/dist/
+*.tsbuildinfo
+
+# Environment & secrets (none used in Round 1 static demo)
+.env
+.env.*
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# Internal image backups, staging collections & legacy unreferenced assets
+image-originals/
+krishibid-image-collection/
+frontend/public/img/
+frontend/public/crops/
+
+# Internal audits, planning & unreferenced brand spec/preview sheets
+docs/UI_REDESIGN_AUDIT.md
+docs/BRAND_ASSET_INVENTORY.md
+docs/UI_DESIGN_SYSTEM.md
+docs/BRAND_IDENTITY.md
+frontend/public/assets/brand/04_Brand_Specs/
+frontend/public/assets/brand/05_Quality_And_Preview_Sheet/

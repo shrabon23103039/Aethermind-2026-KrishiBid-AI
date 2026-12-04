@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <rect x="0" y="0" width="1080" height="1080" fill="#14532D" />
+  <g transform="translate(270, 175) scale(2.7)">
+    <g id="krishibid-symbol">
+      <path id="k-stem" d="M 36 26 L 66 26 L 62 128 C 50 134, 40 142, 32 152 Z" fill="#FFFFFF" />
+      <path id="k-leaf" d="M 62 96 C 72 58, 104 30, 148 26 C 142 68, 112 96, 74 102 L 98 125 L 74 130 L 56 110 Z" fill="#2F7545" />
+      <path id="k-leaf-vein" d="M 68 94 C 90 72, 114 52, 138 35 C 116 58, 94 78, 72 98 Z" fill="#FFFFFF" />
+      <path id="field-harvest-amber" d="M 28 162 C 66 128, 124 130, 168 166 L 150 174 C 114 143, 66 141, 32 169 Z" fill="#C58A2A" />
+      <path id="field-leaf-green" d="M 24 175 C 58 146, 104 148, 138 177 L 120 182 C 92 159, 56 157, 26 180 Z" fill="#C58A2A" />
+      <path id="field-deep-green" d="M 22 186 C 48 167, 82 169, 106 186 L 22 186 Z" fill="#2F7545" />
+      <g id="marketplace-basket">
+        <path d="M 105 95 L 117 95 L 121 104" fill="none" stroke="#C58A2A" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 117 104 L 165 104 L 157 128 L 123 128 Z" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" />
+        <line x1="133" y1="104" x2="135" y2="128" stroke="#C58A2A" stroke-width="3.8" />
+        <line x1="149" y1="104" x2="147" y2="128" stroke="#C58A2A" stroke-width="3.8" />
+        <line x1="120" y1="116" x2="161" y2="116" stroke="#C58A2A" stroke-width="3.8" />
+        <circle cx="129" cy="137" r="5.0" fill="#C58A2A" />
+        <circle cx="152" cy="137" r="5.0" fill="#C58A2A" />
+      </g>
+    </g></g>
+  <text x="540" y="810" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="800" font-size="96" letter-spacing="-1.5">
+    <tspan fill="#FFFFFF">KrishiBid</tspan><tspan fill="#C58A2A"> AI</tspan>
+  </text>
+  <text x="540" y="875" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="600" font-size="30" letter-spacing="1.6" fill="#FFFFFF" opacity="0.92">
+    — National AgriTech — Bangladesh —
+  </text>
+</svg>
